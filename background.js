@@ -44,7 +44,7 @@ function Song(id, artist, track, duration, downloadUrl, service) {
     this.id = id;
 
     var playedSoFar = 0;
-    var scrobbleThreshold = Math.min(duration / 2, 4 * 60);
+    var scrobbleThreshold = Math.min((duration || 0) / 2, 4 * 60);
     
     var ended = false;
     var scrobbleCanceled = false;
